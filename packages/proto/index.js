@@ -126156,7 +126156,7 @@ export const proto = $root.proto = (() => {
                 case 0:
                     m.preference = 0;
                     break;
-                case "BUSINESS_FOLDER_CHAT_PREFERENCE_AUTOMATIC":
+                case "BUSINESS_FOLDER_CHAT_PREFERENCE_NONE":
                 case 1:
                     m.preference = 1;
                     break;
@@ -126202,7 +126202,7 @@ export const proto = $root.proto = (() => {
             BusinessFolderChatPreferenceAction.BusinessFolderChatPreference = (function() {
                 const valuesById = {}, values = Object.create(valuesById);
                 values[valuesById[0] = "BUSINESS_FOLDER_CHAT_PREFERENCE_UNKNOWN"] = 0;
-                values[valuesById[1] = "BUSINESS_FOLDER_CHAT_PREFERENCE_AUTOMATIC"] = 1;
+                values[valuesById[1] = "BUSINESS_FOLDER_CHAT_PREFERENCE_NONE"] = 1;
                 values[valuesById[2] = "BUSINESS_FOLDER_CHAT_PREFERENCE_INBOX"] = 2;
                 values[valuesById[3] = "BUSINESS_FOLDER_CHAT_PREFERENCE_BUSINESS"] = 3;
                 return values;
@@ -149796,7 +149796,7 @@ export const proto = $root.proto = (() => {
 export { $root as default };
 
 /** WhatsApp Web client revision this schema was extracted from. */
-export const revision = 1058029178;
+export const revision = 1058247641;
 
 /** WhatsApp Web version of that revision, in the `[2, 3000, revision]` form Baileys uses. */
-export const waVersion = [2, 3000, 1058029178];
+export const waVersion = [2, 3000, 1058247641];

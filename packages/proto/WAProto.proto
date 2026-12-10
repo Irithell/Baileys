@@ -1,7 +1,7 @@
 syntax = "proto3";
 package proto;
 
-/// WhatsApp Version: 2.3000.1058029178
+/// WhatsApp Version: 2.3000.1058247641
 
 message ACP2Setting {
     optional bool enabled = 1;
@@ -6060,7 +6060,7 @@ message SyncActionValue {
         optional BusinessFolderChatPreference preference = 1;
         enum BusinessFolderChatPreference {
             BUSINESS_FOLDER_CHAT_PREFERENCE_UNKNOWN = 0;
-            BUSINESS_FOLDER_CHAT_PREFERENCE_AUTOMATIC = 1;
+            BUSINESS_FOLDER_CHAT_PREFERENCE_NONE = 1;
             BUSINESS_FOLDER_CHAT_PREFERENCE_INBOX = 2;
             BUSINESS_FOLDER_CHAT_PREFERENCE_BUSINESS = 3;
         }
